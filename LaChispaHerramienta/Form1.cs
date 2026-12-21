@@ -8,8 +8,9 @@ namespace LaChispaHerramienta
             PonerReparar(false);
         }
 
-        private void Form1_Load(object? sender, EventArgs e)
+        private async void Form1_Load(object? sender, EventArgs e)
         {
+            await BuscarActualizacion.Ejecutar(false);
         }
 
         private void PonerReparar(bool activo)
@@ -50,6 +51,11 @@ namespace LaChispaHerramienta
         private void button5_Click(object? sender, EventArgs e)
         {
             ComprobarArchivos.Ejecutar();
+        }
+
+        private async void linkLabel2_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            await BuscarActualizacion.Ejecutar(true);
         }
     }
 }

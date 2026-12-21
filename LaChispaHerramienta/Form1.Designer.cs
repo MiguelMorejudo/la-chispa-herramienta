@@ -38,6 +38,7 @@
             button4 = new Button();
             button5 = new Button();
             pictureBox1 = new PictureBox();
+            linkLabel2 = new LinkLabel();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
@@ -137,11 +138,23 @@
             pictureBox1.TabIndex = 8;
             pictureBox1.TabStop = false;
             // 
+            // linkLabel2
+            // 
+            linkLabel2.AutoSize = true;
+            linkLabel2.Location = new Point(250, 616);
+            linkLabel2.Name = "linkLabel2";
+            linkLabel2.Size = new Size(125, 15);
+            linkLabel2.TabIndex = 10;
+            linkLabel2.TabStop = true;
+            linkLabel2.Text = "Buscar actualizaciones\r\n";
+            linkLabel2.LinkClicked += linkLabel2_LinkClicked;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(384, 619);
+            ClientSize = new Size(384, 640);
+            Controls.Add(linkLabel2);
             Controls.Add(pictureBox1);
             Controls.Add(button5);
             Controls.Add(button4);
@@ -172,5 +185,6 @@
         private Button button4;
         private Button button5;
         private PictureBox pictureBox1;
+        private LinkLabel linkLabel2;
     }
 }
