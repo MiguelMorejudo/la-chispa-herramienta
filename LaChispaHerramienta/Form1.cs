@@ -5,6 +5,51 @@ namespace LaChispaHerramienta
         public Form1()
         {
             InitializeComponent();
+            PonerReparar(false);
+        }
+
+        private void Form1_Load(object? sender, EventArgs e)
+        {
+        }
+
+        private void PonerReparar(bool activo)
+        {
+            button4.Enabled = activo;
+            button4.BackColor = activo ? Color.Firebrick : Color.Gray;
+            button4.ForeColor = activo ? Color.Yellow : Color.LightGray;
+        }
+
+        private void button1_Click(object? sender, EventArgs e)
+        {
+            ActualizarProgramas.Ejecutar();
+        }
+
+        private async void button2_Click(object? sender, EventArgs e)
+        {
+            button2.Enabled = false;
+            await LimpiarTemporales.Ejecutar();
+            button2.Enabled = true;
+        }
+
+        private async void button3_Click(object? sender, EventArgs e)
+        {
+            button3.Enabled = false;
+            PonerReparar(false);
+            bool reparable = await AnalizarWindows.Ejecutar();
+            PonerReparar(reparable);
+            button3.Enabled = true;
+        }
+
+        private async void button4_Click(object? sender, EventArgs e)
+        {
+            button4.Enabled = false;
+            bool bien = await RepararWindows.Ejecutar();
+            PonerReparar(!bien);
+        }
+
+        private void button5_Click(object? sender, EventArgs e)
+        {
+            ComprobarArchivos.Ejecutar();
         }
     }
 }
