@@ -10,24 +10,33 @@ namespace LaChispaHerramienta
             DialogResult r = MessageBox.Show(
                 "Se va a analizar Windows.\n\n" +
                 "• Puede tardar varios minutos.\n" +
+                "• Verás una ventana negra con el progreso: no la cierres.\n" +
+                "• Al terminar, pulsa una tecla en esa ventana.\n" +
                 "• Pedirá permisos de administrador.\n\n" +
                 "¿Quieres continuar?",
                 "La Chispa Herramienta", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
             if (r != DialogResult.Yes) return false;
 
+            string bat = Path.Combine(Path.GetTempPath(), "chispa_scan.bat");
             string salida = Path.Combine(Path.GetTempPath(), "chispa_scan.txt");
 
             try
             {
                 File.Delete(salida);
+                File.WriteAllText(bat,
+                    "@echo off\r\n" +
+                    "DISM /Online /Cleanup-Image /ScanHealth\r\n" +
+                    "DISM /Online /Cleanup-Image /CheckHealth > \"%~dp0chispa_scan.txt\" 2>&1\r\n" +
+                    "type \"%~dp0chispa_scan.txt\"\r\n" +
+                    "echo.\r\n" +
+                    "pause\r\n",
+                    Encoding.ASCII);
 
                 using Process? p = Process.Start(new ProcessStartInfo
                 {
-                    FileName = "cmd.exe",
-                    Arguments = "/c DISM /Online /Cleanup-Image /ScanHealth > \"" + salida + "\" 2>&1",
+                    FileName = bat,
                     UseShellExecute = true,
-                    Verb = "runas",
-                    WindowStyle = ProcessWindowStyle.Minimized
+                    Verb = "runas"
                 });
                 if (p == null) return false;
 
@@ -37,7 +46,7 @@ namespace LaChispaHerramienta
                     ? File.ReadAllText(salida, Encoding.Latin1).ToLowerInvariant()
                     : "";
 
-                if (t.Contains("no se ha detectado") || t.Contains("no component store corruption"))
+                if (t.Contains("no se ha detectado") || t.Contains("no se detectaron") || t.Contains("no component store corruption"))
                 {
                     Utilidades.Avisar("Windows está sano. No hace falta reparar.");
                     return false;
