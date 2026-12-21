@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             label1 = new Label();
             label2 = new Label();
             label3 = new Label();
@@ -36,6 +37,8 @@
             button3 = new Button();
             button4 = new Button();
             button5 = new Button();
+            pictureBox1 = new PictureBox();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // label1
@@ -44,7 +47,7 @@
             label1.Font = new Font("Comic Sans MS", 12.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.Purple;
             label1.ImageAlign = ContentAlignment.TopCenter;
-            label1.Location = new Point(109, 116);
+            label1.Location = new Point(12, 114);
             label1.Name = "label1";
             label1.Size = new Size(349, 75);
             label1.TabIndex = 0;
@@ -56,7 +59,7 @@
             label2.AutoSize = true;
             label2.Font = new Font("MV Boli", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.Red;
-            label2.Location = new Point(476, 684);
+            label2.Location = new Point(300, 595);
             label2.Name = "label2";
             label2.Size = new Size(75, 17);
             label2.TabIndex = 1;
@@ -66,7 +69,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.Blue;
-            label3.Location = new Point(12, 686);
+            label3.Location = new Point(12, 597);
             label3.Name = "label3";
             label3.Size = new Size(140, 15);
             label3.TabIndex = 2;
@@ -74,7 +77,7 @@
             // 
             // button1
             // 
-            button1.Location = new Point(172, 215);
+            button1.Location = new Point(86, 206);
             button1.Name = "button1";
             button1.Size = new Size(222, 49);
             button1.TabIndex = 3;
@@ -84,7 +87,7 @@
             // 
             // button2
             // 
-            button2.Location = new Point(172, 283);
+            button2.Location = new Point(86, 261);
             button2.Name = "button2";
             button2.Size = new Size(222, 49);
             button2.TabIndex = 4;
@@ -94,7 +97,7 @@
             // 
             // button3
             // 
-            button3.Location = new Point(172, 352);
+            button3.Location = new Point(86, 374);
             button3.Name = "button3";
             button3.Size = new Size(222, 51);
             button3.TabIndex = 5;
@@ -106,7 +109,7 @@
             // 
             button4.BackColor = Color.Red;
             button4.ForeColor = Color.Yellow;
-            button4.Location = new Point(172, 488);
+            button4.Location = new Point(86, 431);
             button4.Name = "button4";
             button4.Size = new Size(222, 51);
             button4.TabIndex = 6;
@@ -116,7 +119,7 @@
             // 
             // button5
             // 
-            button5.Location = new Point(172, 545);
+            button5.Location = new Point(86, 524);
             button5.Name = "button5";
             button5.Size = new Size(222, 44);
             button5.TabIndex = 7;
@@ -124,11 +127,22 @@
             button5.UseVisualStyleBackColor = true;
             button5.Click += button5_Click;
             // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(125, 12);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(134, 81);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 8;
+            pictureBox1.TabStop = false;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(563, 710);
+            ClientSize = new Size(384, 619);
+            Controls.Add(pictureBox1);
             Controls.Add(button5);
             Controls.Add(button4);
             Controls.Add(button3);
@@ -138,9 +152,11 @@
             Controls.Add(label2);
             Controls.Add(label1);
             FormBorderStyle = FormBorderStyle.FixedSingle;
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "Form1";
             Text = "La Chispa Herramienta v1.0";
             Load += Form1_Load;
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -155,5 +171,6 @@
         private Button button3;
         private Button button4;
         private Button button5;
+        private PictureBox pictureBox1;
     }
 }
