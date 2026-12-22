@@ -60,7 +60,7 @@
             label2.AutoSize = true;
             label2.Font = new Font("MV Boli", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.Red;
-            label2.Location = new Point(300, 595);
+            label2.Location = new Point(157, 571);
             label2.Name = "label2";
             label2.Size = new Size(75, 17);
             label2.TabIndex = 1;
@@ -70,7 +70,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.Blue;
-            label3.Location = new Point(12, 597);
+            label3.Location = new Point(12, 616);
             label3.Name = "label3";
             label3.Size = new Size(140, 15);
             label3.TabIndex = 2;
