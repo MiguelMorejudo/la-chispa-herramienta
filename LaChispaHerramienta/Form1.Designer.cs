@@ -58,11 +58,11 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("MV Boli", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.Font = new Font("Times New Roman", 12.75F, FontStyle.Italic, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.Red;
-            label2.Location = new Point(156, 475);
+            label2.Location = new Point(143, 463);
             label2.Name = "label2";
-            label2.Size = new Size(75, 17);
+            label2.Size = new Size(88, 19);
             label2.TabIndex = 1;
             label2.Text = "Versión 1.0";
             // 
@@ -70,7 +70,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.Blue;
-            label3.Location = new Point(12, 505);
+            label3.Location = new Point(12, 492);
             label3.Name = "label3";
             label3.Size = new Size(140, 15);
             label3.TabIndex = 2;
@@ -78,6 +78,7 @@
             // 
             // button1
             // 
+            button1.Font = new Font("Times New Roman", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             button1.Location = new Point(86, 174);
             button1.Name = "button1";
             button1.Size = new Size(222, 49);
@@ -88,6 +89,7 @@
             // 
             // button2
             // 
+            button2.Font = new Font("Times New Roman", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             button2.Location = new Point(86, 229);
             button2.Name = "button2";
             button2.Size = new Size(222, 49);
@@ -98,6 +100,7 @@
             // 
             // button3
             // 
+            button3.Font = new Font("Times New Roman", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             button3.Location = new Point(86, 302);
             button3.Name = "button3";
             button3.Size = new Size(222, 51);
@@ -109,6 +112,7 @@
             // button4
             // 
             button4.BackColor = Color.Red;
+            button4.Font = new Font("Times New Roman", 11.25F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             button4.ForeColor = Color.Yellow;
             button4.Location = new Point(86, 359);
             button4.Name = "button4";
@@ -120,7 +124,8 @@
             // 
             // button5
             // 
-            button5.Location = new Point(86, 428);
+            button5.Font = new Font("Times New Roman", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            button5.Location = new Point(86, 416);
             button5.Name = "button5";
             button5.Size = new Size(222, 44);
             button5.TabIndex = 7;
@@ -141,7 +146,7 @@
             // linkLabel2
             // 
             linkLabel2.AutoSize = true;
-            linkLabel2.Location = new Point(236, 505);
+            linkLabel2.Location = new Point(247, 492);
             linkLabel2.Name = "linkLabel2";
             linkLabel2.Size = new Size(125, 15);
             linkLabel2.TabIndex = 10;
