@@ -48,7 +48,7 @@
             label1.Font = new Font("Comic Sans MS", 12.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.Purple;
             label1.ImageAlign = ContentAlignment.TopCenter;
-            label1.Location = new Point(12, 114);
+            label1.Location = new Point(12, 96);
             label1.Name = "label1";
             label1.Size = new Size(349, 75);
             label1.TabIndex = 0;
@@ -60,7 +60,7 @@
             label2.AutoSize = true;
             label2.Font = new Font("MV Boli", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.Red;
-            label2.Location = new Point(157, 571);
+            label2.Location = new Point(156, 475);
             label2.Name = "label2";
             label2.Size = new Size(75, 17);
             label2.TabIndex = 1;
@@ -70,7 +70,7 @@
             // 
             label3.AutoSize = true;
             label3.ForeColor = Color.Blue;
-            label3.Location = new Point(12, 616);
+            label3.Location = new Point(12, 505);
             label3.Name = "label3";
             label3.Size = new Size(140, 15);
             label3.TabIndex = 2;
@@ -78,7 +78,7 @@
             // 
             // button1
             // 
-            button1.Location = new Point(86, 206);
+            button1.Location = new Point(86, 174);
             button1.Name = "button1";
             button1.Size = new Size(222, 49);
             button1.TabIndex = 3;
@@ -88,7 +88,7 @@
             // 
             // button2
             // 
-            button2.Location = new Point(86, 261);
+            button2.Location = new Point(86, 229);
             button2.Name = "button2";
             button2.Size = new Size(222, 49);
             button2.TabIndex = 4;
@@ -98,7 +98,7 @@
             // 
             // button3
             // 
-            button3.Location = new Point(86, 374);
+            button3.Location = new Point(86, 302);
             button3.Name = "button3";
             button3.Size = new Size(222, 51);
             button3.TabIndex = 5;
@@ -110,7 +110,7 @@
             // 
             button4.BackColor = Color.Red;
             button4.ForeColor = Color.Yellow;
-            button4.Location = new Point(86, 431);
+            button4.Location = new Point(86, 359);
             button4.Name = "button4";
             button4.Size = new Size(222, 51);
             button4.TabIndex = 6;
@@ -120,7 +120,7 @@
             // 
             // button5
             // 
-            button5.Location = new Point(86, 524);
+            button5.Location = new Point(86, 428);
             button5.Name = "button5";
             button5.Size = new Size(222, 44);
             button5.TabIndex = 7;
@@ -141,7 +141,7 @@
             // linkLabel2
             // 
             linkLabel2.AutoSize = true;
-            linkLabel2.Location = new Point(250, 616);
+            linkLabel2.Location = new Point(236, 505);
             linkLabel2.Name = "linkLabel2";
             linkLabel2.Size = new Size(125, 15);
             linkLabel2.TabIndex = 10;
@@ -153,7 +153,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(384, 640);
+            ClientSize = new Size(384, 528);
             Controls.Add(linkLabel2);
             Controls.Add(pictureBox1);
             Controls.Add(button5);
