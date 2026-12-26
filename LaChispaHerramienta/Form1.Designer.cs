@@ -61,7 +61,7 @@
             label2.AutoSize = true;
             label2.Font = new Font("Times New Roman", 12.75F, FontStyle.Italic, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.FromArgb(255, 128, 0);
-            label2.Location = new Point(143, 463);
+            label2.Location = new Point(145, 461);
             label2.Name = "label2";
             label2.Size = new Size(88, 19);
             label2.TabIndex = 1;
