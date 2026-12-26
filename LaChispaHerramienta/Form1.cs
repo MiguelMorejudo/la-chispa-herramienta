@@ -5,6 +5,7 @@ namespace LaChispaHerramienta
         public Form1()
         {
             InitializeComponent();
+            labelVersion.Text = "Versión " + Application.ProductVersion;
             PonerReparar(false);
         }
 

@@ -30,7 +30,7 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             label1 = new Label();
-            label2 = new Label();
+            labelVersion = new Label();
             label3 = new Label();
             button1 = new Button();
             button2 = new Button();
@@ -56,16 +56,16 @@
             label1.Text = "Herramienta para limpiar y actualizar los\r\narchivos de tu ordenador personal de\r\nmanera rápida y sencilla";
             label1.TextAlign = ContentAlignment.TopCenter;
             // 
-            // label2
+            // labelVersion
             // 
-            label2.AutoSize = true;
-            label2.Font = new Font("Times New Roman", 12.75F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label2.ForeColor = Color.FromArgb(255, 128, 0);
-            label2.Location = new Point(145, 461);
-            label2.Name = "label2";
-            label2.Size = new Size(88, 19);
-            label2.TabIndex = 1;
-            label2.Text = "Versión 1.2";
+            labelVersion.AutoSize = true;
+            labelVersion.Font = new Font("Times New Roman", 12.75F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            labelVersion.ForeColor = Color.FromArgb(255, 128, 0);
+            labelVersion.Location = new Point(145, 461);
+            labelVersion.Name = "labelVersion";
+            labelVersion.Size = new Size(88, 19);
+            labelVersion.TabIndex = 1;
+            labelVersion.Text = "Versión 1.2";
             // 
             // label3
             // 
@@ -183,7 +183,7 @@
             Controls.Add(button2);
             Controls.Add(button1);
             Controls.Add(label3);
-            Controls.Add(label2);
+            Controls.Add(labelVersion);
             Controls.Add(label1);
             FormBorderStyle = FormBorderStyle.FixedSingle;
             Icon = (Icon)resources.GetObject("$this.Icon");
@@ -198,7 +198,7 @@
         #endregion
 
         private Label label1;
-        private Label label2;
+        private Label labelVersion;
         private Label label3;
         private Button button1;
         private Button button2;
