@@ -39,6 +39,7 @@
             button5 = new Button();
             pictureBox1 = new PictureBox();
             linkLabel2 = new LinkLabel();
+            label4 = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
@@ -156,11 +157,24 @@
             linkLabel2.Text = "Buscar actualizaciones\r\n";
             linkLabel2.LinkClicked += linkLabel2_LinkClicked;
             // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Comic Sans MS", 12.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.Red;
+            label4.Location = new Point(23, 21);
+            label4.Name = "label4";
+            label4.Size = new Size(83, 50);
+            label4.TabIndex = 11;
+            label4.Text = "Proyecto\r\npersonal";
+            label4.TextAlign = ContentAlignment.TopCenter;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(384, 528);
+            Controls.Add(label4);
             Controls.Add(linkLabel2);
             Controls.Add(pictureBox1);
             Controls.Add(button5);
@@ -193,5 +207,6 @@
         private Button button5;
         private PictureBox pictureBox1;
         private LinkLabel linkLabel2;
+        private Label label4;
     }
 }
