@@ -48,7 +48,7 @@
             label1.Font = new Font("Comic Sans MS", 12.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.Purple;
             label1.ImageAlign = ContentAlignment.TopCenter;
-            label1.Location = new Point(12, 96);
+            label1.Location = new Point(23, 86);
             label1.Name = "label1";
             label1.Size = new Size(349, 75);
             label1.TabIndex = 0;
@@ -59,49 +59,51 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Times New Roman", 12.75F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label2.ForeColor = Color.Red;
+            label2.ForeColor = Color.FromArgb(255, 128, 0);
             label2.Location = new Point(143, 463);
             label2.Name = "label2";
             label2.Size = new Size(88, 19);
             label2.TabIndex = 1;
-            label2.Text = "Versión 1.0";
+            label2.Text = "Versión 1.2";
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = Color.Blue;
+            label3.ForeColor = Color.Green;
             label3.Location = new Point(12, 492);
             label3.Name = "label3";
             label3.Size = new Size(140, 15);
             label3.TabIndex = 2;
             label3.Text = "© 2026 Miguel Morejudo";
+            label3.Click += label3_Click;
             // 
             // button1
             // 
             button1.Font = new Font("Times New Roman", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.Location = new Point(86, 174);
+            button1.Location = new Point(86, 164);
             button1.Name = "button1";
-            button1.Size = new Size(222, 49);
+            button1.Size = new Size(222, 51);
             button1.TabIndex = 3;
-            button1.Text = "Actualizar programas";
+            button1.Text = "Actualizar programas\r\n";
             button1.UseVisualStyleBackColor = true;
             button1.Click += button1_Click;
             // 
             // button2
             // 
+            button2.BackColor = Color.FromArgb(128, 255, 128);
             button2.Font = new Font("Times New Roman", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button2.Location = new Point(86, 229);
+            button2.Location = new Point(86, 221);
             button2.Name = "button2";
-            button2.Size = new Size(222, 49);
+            button2.Size = new Size(222, 51);
             button2.TabIndex = 4;
             button2.Text = "Limpiar papelera y temporales";
-            button2.UseVisualStyleBackColor = true;
+            button2.UseVisualStyleBackColor = false;
             button2.Click += button2_Click;
             // 
             // button3
             // 
             button3.Font = new Font("Times New Roman", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button3.Location = new Point(86, 302);
+            button3.Location = new Point(86, 293);
             button3.Name = "button3";
             button3.Size = new Size(222, 51);
             button3.TabIndex = 5;
@@ -114,7 +116,7 @@
             button4.BackColor = Color.Red;
             button4.Font = new Font("Times New Roman", 11.25F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             button4.ForeColor = Color.Yellow;
-            button4.Location = new Point(86, 359);
+            button4.Location = new Point(86, 350);
             button4.Name = "button4";
             button4.Size = new Size(222, 51);
             button4.TabIndex = 6;
@@ -125,9 +127,9 @@
             // button5
             // 
             button5.Font = new Font("Times New Roman", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button5.Location = new Point(86, 416);
+            button5.Location = new Point(86, 407);
             button5.Name = "button5";
-            button5.Size = new Size(222, 44);
+            button5.Size = new Size(222, 51);
             button5.TabIndex = 7;
             button5.Text = "Reparar archivos de sistema";
             button5.UseVisualStyleBackColor = true;
@@ -136,7 +138,7 @@
             // pictureBox1
             // 
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(125, 12);
+            pictureBox1.Location = new Point(125, 2);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(134, 81);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
@@ -172,7 +174,7 @@
             FormBorderStyle = FormBorderStyle.FixedSingle;
             Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "Form1";
-            Text = "La Chispa Herramienta v1.0";
+            Text = "La Chispa Herramienta v1.2";
             Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
