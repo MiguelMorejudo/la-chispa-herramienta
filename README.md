@@ -28,4 +28,19 @@ Herramienta para limpiar y actualizar los archivos de tu ordenador personal de m
 
 - **v1.0 (21/12/2026):** primera versión con los cinco botones.
 
+
+
+
+## Novedades
+
+### v1.2 (26/12/2026)
+- La ventana y el nombre del .exe muestran la versión automáticamente.
+
+### v1.3 (26/12/2026)
+- Versión de prueba del sistema de actualizaciones.
+
+### v1.4 (27/12/2026)
+- Busca actualizaciones automáticamente al abrir.
+- Aviso antes de actualizar los programas.
+
 © 2026 Miguel Morejudo
