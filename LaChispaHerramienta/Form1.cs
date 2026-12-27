@@ -24,13 +24,15 @@ namespace LaChispaHerramienta
 
         private void button1_Click(object? sender, EventArgs e)
         {
+            ActualizarProgramas.Ejecutar();
+
             MessageBox.Show(
-                "Se abrirá una ventana negra.\nSi pregunta si aceptas, escribe la letra que ponga junto a \"Sí\" y pulsa Enter.",
+                "Si la ventana negra pregunta si aceptas, escribe la letra que ponga junto a \"Sí\" y pulsa Enter.",
                 "Actualizar programas",
                 MessageBoxButtons.OK,
-                MessageBoxIcon.Information);
-
-            ActualizarProgramas.Ejecutar();
+                MessageBoxIcon.Information,
+                MessageBoxDefaultButton.Button1,
+                MessageBoxOptions.DefaultDesktopOnly);
         }
 
         private async void button2_Click(object? sender, EventArgs e)
