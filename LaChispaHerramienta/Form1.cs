@@ -6,6 +6,7 @@ namespace LaChispaHerramienta
         {
             InitializeComponent();
             labelVersion.Text = "Versión " + Application.ProductVersion;
+            Text = "La Chispa Herramienta v" + Application.ProductVersion;
             PonerReparar(false);
         }
 
