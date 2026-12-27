@@ -43,4 +43,7 @@ Herramienta para limpiar y actualizar los archivos de tu ordenador personal de m
 - Busca actualizaciones automáticamente al abrir.
 - Aviso antes de actualizar los programas.
 
+### v1.5 (27/12/2026)
+- Se actualiza la ventana de windows a la versión en curso. 
+
 © 2026 Miguel Morejudo
