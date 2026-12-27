@@ -17,8 +17,7 @@ namespace LaChispaHerramienta
         {
             try
             {
-                if (!forzar && !Toca()) return;
-
+                
                 using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(10) };
                 http.DefaultRequestHeaders.UserAgent.ParseAdd("LaChispaHerramienta");
 
