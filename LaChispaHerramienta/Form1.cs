@@ -5,8 +5,7 @@ namespace LaChispaHerramienta
         public Form1()
         {
             InitializeComponent();
-            labelVersion.Text = "Versión " + Application.ProductVersion;
-            Text = "La Chispa Herramienta v" + Application.ProductVersion;
+            Text = "La Chispa Herramienta v" + Application.ProductVersion + " (Proyecto personal)";
             PonerReparar(false);
         }
 
