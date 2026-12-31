@@ -50,6 +50,31 @@ namespace LaChispaHerramienta
             button3.Enabled = true;
         }
 
+        protected override void OnLoad(EventArgs e)
+        {
+            base.OnLoad(e);
+
+            // La ventana ocupará un 55 % del alto de la pantalla
+            float f = Screen.FromControl(this).WorkingArea.Height * 0.55f / Height;
+            f = Math.Clamp(f, 0.8f, 1.6f);
+
+            var letras = Todos(this).Select(c => (control: c, letra: c.Font)).ToList();
+            Scale(new SizeF(f, f));
+            foreach (var (control, letra) in letras)
+                control.Font = new Font(letra.FontFamily, letra.Size * f, letra.Style);
+
+            CenterToScreen();
+        }
+
+        private static IEnumerable<Control> Todos(Control padre)
+        {
+            foreach (Control c in padre.Controls)
+            {
+                yield return c;
+                foreach (Control hijo in Todos(c)) yield return hijo;
+            }
+        }
+
         private async void button4_Click(object? sender, EventArgs e)
         {
             button4.Enabled = false;
