@@ -166,9 +166,9 @@
             // 
             // label2
             // 
-            label2.Location = new Point(82, 6);
+            label2.Location = new Point(6, 0);
             label2.Name = "label2";
-            label2.Size = new Size(222, 15);
+            label2.Size = new Size(351, 21);
             label2.TabIndex = 5;
             label2.Text = "Utilizar al menos una vez por semana";
             label2.TextAlign = ContentAlignment.MiddleCenter;
