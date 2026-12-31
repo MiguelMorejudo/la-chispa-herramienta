@@ -7,6 +7,16 @@ namespace LaChispaHerramienta
             InitializeComponent();
             Text = "La Chispa Herramienta v" + Application.ProductVersion + " (Proyecto personal)";
             PonerReparar(false);
+            groupBox2.Paint += PintarPeligro;
+        }
+
+        private void PintarPeligro(object? sender, PaintEventArgs e)
+        {
+            var caja = (GroupBox)sender!;
+            using var rayas = new System.Drawing.Drawing2D.HatchBrush(
+                System.Drawing.Drawing2D.HatchStyle.WideUpwardDiagonal, Color.Black, Color.Gold);
+            using var borde = new Pen(rayas, 16); // grosor del rayado
+            e.Graphics.DrawRectangle(borde, caja.ClientRectangle);
         }
 
         private async void Form1_Load(object? sender, EventArgs e)

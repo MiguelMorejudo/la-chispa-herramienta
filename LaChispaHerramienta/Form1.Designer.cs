@@ -153,6 +153,7 @@
             // 
             // groupBox1
             // 
+            groupBox1.BackColor = Color.FromArgb(192, 255, 192);
             groupBox1.Controls.Add(label2);
             groupBox1.Controls.Add(button2);
             groupBox1.Controls.Add(button1);
@@ -174,6 +175,7 @@
             // 
             // groupBox2
             // 
+            groupBox2.BackColor = Color.FromArgb(255, 192, 128);
             groupBox2.Controls.Add(label4);
             groupBox2.Controls.Add(button4);
             groupBox2.Controls.Add(button3);
@@ -211,6 +213,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(255, 255, 192);
             ClientSize = new Size(517, 536);
             Controls.Add(label5);
             Controls.Add(groupBox2);
